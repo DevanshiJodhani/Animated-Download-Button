@@ -1,0 +1,92 @@
+:root {
+  --bg: #121c26;
+  --button-bg: #18232e;
+  --muted: #97a2ad;
+  --text: #e9eef6;
+  --accent: #c9a15a;
+  --radius: 14px;
+}
+
+body{
+    height: 100vh;
+    background: var(--bg);
+    margin: 0;
+    display: grid;
+    place-items: center;
+    font-family: sans-serif;
+    color: var(--text);
+}
+.box{
+    background: var(--bg);
+    padding: 16px;
+    border-radius: 18px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    min-width: 320px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.9);
+}
+.download{
+    --w: 70px;
+    --h: 44px;
+    width: var(--w);
+    height: var(--h);
+    display: inline-grid;
+    place-items: center;
+    border-radius: 999;
+    background: var(--button-bg);
+    border: 1px solid rgba(255,255,255,0.04);
+    cursor: pointer;
+    position: relative;
+    padding: 0 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.download .icon{
+    font-size: 18px;
+    color: var(--text);
+    transition: 0.22s ease;
+}
+
+.meta{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.label{
+    font-size: 12px;
+    font-weight: 600;
+
+}
+.sub{
+    font-size: 9px;
+    color: var(--muted);
+}
+.progress{
+    width: 220px;
+    height: 6px;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+    background: rgba(255,255,255,0.05);
+}
+.progress .fill{
+    width: 0%;
+    height: 100%;
+    border-radius: 6px;
+    background: linear-gradient(90deg, var(--accent), #f3dfb6);
+    transition: width 0.12s linear;
+}
+.download.success{
+    background: linear-gradient(
+        90deg, 
+        rgba(201,161,90,0.12),
+        rgba(201,161,90,0.08)
+    );
+    border-color: rgba(201,161,90,0.2);
+}
+.hint{
+    margin-left: auto;
+    font-size: 10px;
+    color: var(--muted);
+}

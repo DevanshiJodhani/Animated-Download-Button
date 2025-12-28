@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Elegant Download Button — New Design</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box" role="group" aria-label="Download control">
+  <button id="btn" class="download" title="Download file" aria-pressed="false">
+    <i id="ico" class="fa-solid fa-download icon" aria-hidden="true"></i>
+  </button>
+  <div style="display:flex;flex-direction:column; gap:8px; min-width:220px;">
+    <div style="display:flex;align-items:flex-start;gap:8px">
+      <div class="meta">
+        <div id="title" class="label">Download</div>
+        <div id="size" class="sub">Small • 1.2 MB</div>
+      </div>
+      <div class="hint" id="hint">Click to start</div>
+    </div>
+    <div class="progress" aria-hidden="true">
+      <div id="fill" class="fill"></div>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
